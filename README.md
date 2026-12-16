@@ -11,12 +11,12 @@
 <h3>✦ Contact ✦</h3>
 
 <p align="center">
-  <a href="https://github.com/aclaeva"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
+  <a href="https://github.com/asapphirus"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
   <a href="mailto:emailsnowdown@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <a href="https://discord.com/users/925481000396521492"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
   <a href="https://x.com/aclaeva_"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
-  <a href="https://discord.gg/j5jWx65skR" target="_blank">
-    <img src="Button.png" alt="Aclaevault Portfolio" width="100" height="30>
+  <a href="https://discord.gg/2Eu6KRrJ3e" target="_blank">
+    <img src="Button.png" alt="Sapphire Studios" width="100" height="30>
 </a>
 </p>
 
