@@ -16,7 +16,7 @@
   <a href="https://discord.com/users/925481000396521492"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white"></a>
   <a href="https://x.com/aclaeva_"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
   <a href="https://discord.gg/2Eu6KRrJ3e" target="_blank">
-    <img src="Button.png" alt="Sapphire Studios" width="110" height="30>
+    <img src="Button.png" alt="Sapphire Studios" width="130" height="30>
 </a>
 </p>
 
